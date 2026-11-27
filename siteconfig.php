@@ -19,10 +19,10 @@ if (!defined('IN_SCRIPT')) {
 // that the update runs as be allowed to create temporary tables (and that the db support that).
 // This may require the database administrator to GRANT CREATE TEMPORARY TABLES on db.* to dbuser
 $dbtype         = 'mysqli';
-$dbhost         = 'localhost';
-$dbuser         = 'admin';
-$dbpasswd       = 'admin';
-$dbname         = 'phpdvdprofiler';
+$dbhost         = 'db';
+$dbuser         = 'db';
+$dbpasswd       = 'db';
+$dbname         = 'db';
 $dbport         = '';   // leave blank if on default port
 $table_prefix       = 'DVDPROFILER_';
 $force_cleanup      = false;
